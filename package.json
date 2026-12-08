@@ -19,7 +19,6 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
-    "@rolldown/plugin-babel": "^0.3.1",
     "@rollup/wasm-node": "^4.70.0",
     "@types/babel__core": "^7.20.5",
     "@types/node": "^26.6.6",
